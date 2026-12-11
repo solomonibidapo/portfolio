@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Solomon Ibidapo</title>
+  <meta name="description" content="Projects by Solomon Ibidapo: password vault, Solo'sPicks, Signal Deck, client websites and more.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <!-- Applies the visitor's saved Theme Lab settings before the page draws -->
+  <script src="js/theme.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">SI</span>
+        Solomon Ibidapo
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html" aria-current="page">Projects</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="theme-lab.html">Theme Lab</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <section class="page-intro">
+        <h1>Projects</h1>
+        <p>Things I've built for class, for clients and for myself. Each one taught me something I couldn't have learned from a lecture.</p>
+      </section>
+      <section aria-label="Project list">
+      <article class="project">
+        <div>
+          <p class="kind">Security</p>
+          <p class="status">In progress</p>
+        </div>
+        <div>
+          <h2>Encrypted password vault</h2>
+          <p>A command-line password manager for Linux. Credentials are encrypted before they ever touch the disk, and the vault unlocks only with a master password. The goal is a tool I can explain line by line, from key derivation to file permissions.</p>
+          <ul class="tags" aria-label="Tools used"><li>Linux</li><li>Encryption</li><li>Command line</li></ul>
+        </div>
+      </article>
+      <article class="project">
+        <div>
+          <p class="kind">Senior design project</p>
+          <p class="status">Presented Dec 2026</p>
+        </div>
+        <div>
+          <h2>Solo'sPicks</h2>
+          <p>A full-stack sports prediction app for college football and the NFL. Its models work from team statistics rather than copying betting lines, and they run on their own: the app gathers the data, produces picks and shows them in tabs for each league.</p>
+          <ul class="tags" aria-label="Tools used"><li>Full stack</li><li>Data models</li><li>Sports analytics</li></ul>
+        </div>
+      </article>
+      <article class="project">
+        <div>
+          <p class="kind">Personal tool</p>
+          <p class="status">In use</p>
+        </div>
+        <div>
+          <h2>Signal Deck</h2>
+          <p>A Python signal scanner for futures markets (micro S&amp;P 500, gold and silver). It backtests strategies, runs in paper-trading mode, reads live bars through a NinjaTrader bridge and shows buy and sell signals on a phone-sized dashboard.</p>
+          <ul class="tags" aria-label="Tools used"><li>Python</li><li>Backtesting</li><li>Dashboard</li></ul>
+        </div>
+      </article>
+      <article class="project">
+        <div>
+          <p class="kind">Client work</p>
+          <p class="status">Live</p>
+        </div>
+        <div>
+          <h2>IAM Healthcare Services website</h2>
+          <p>A full rebuild of a home care agency's website, front end and back end. The client's biggest problem was a care-request form that never reached her, so I rebuilt it to deliver every request straight to her inbox. Deployed on Vercel.</p>
+          <ul class="tags" aria-label="Tools used"><li>HTML/CSS/JS</li><li>Forms</li><li>Vercel</li></ul>
+        </div>
+      </article>
+      <article class="project">
+        <div>
+          <p class="kind">Web app</p>
+          <p class="status">Prototype</p>
+        </div>
+        <div>
+          <h2>Slotline</h2>
+          <p>A calendar optimizer that runs entirely in the browser. It imports .ics files, accepts plain-English scheduling commands through the Anthropic API and draws overlapping events side by side so conflicts are easy to see.</p>
+          <ul class="tags" aria-label="Tools used"><li>JavaScript</li><li>APIs</li><li>Calendars</li></ul>
+        </div>
+      </article>
+      </section>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; <span id="year">2026</span> Solomon Ibidapo. Computer Science, Tuskegee University.</p>
+    </div>
+  </footer>
+</body>
+</html>
