@@ -4,7 +4,7 @@ A six-page cybersecurity portfolio built with plain HTML, CSS and JavaScript for
 
 ## Pages
 - `index.html` — Home (hero image, overview)
-- `about.html` — Education, civic work, goals (lists)
+- `about.html` — Education, projects, goals (lists)
 - `projects.html` — Project write-ups
 - `skills.html` — Skills table
 - `resources.html` — External cybersecurity links
