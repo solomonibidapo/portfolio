@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Theme Lab | Solomon Ibidapo</title>
+  <meta name="description" content="Change this site's colors, fonts and text size, then save your theme for every page.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <!-- Applies the visitor's saved Theme Lab settings before the page draws -->
+  <script src="js/theme.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">SI</span>
+        Solomon Ibidapo
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="theme-lab.html" aria-current="page">Theme Lab</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <section class="page-intro">
+        <h1>Theme Lab</h1>
+        <p>Restyle this whole site. Changes show up as you make them. Save to keep your theme on every page, or reset to go back to the original.</p>
+      </section>
+
+      <div class="lab">
+        <form class="lab-form" id="theme-form" novalidate>
+          <fieldset>
+            <legend>Colors</legend>
+            <label for="scheme">Color scheme</label>
+            <select id="scheme" name="scheme"></select>
+
+            <div class="inline-field" style="margin-top:1rem">
+              <label for="accent">Accent color</label>
+              <input type="color" id="accent" name="accent" value="#9b1b30">
+              <button type="button" class="btn btn-ghost" id="accent-reset">Use scheme accent</button>
+            </div>
+            <p class="hint">The accent colors links, buttons and highlights.</p>
+          </fieldset>
+
+          <fieldset>
+            <legend>Type</legend>
+            <p id="font-label" style="font-weight:600;margin-bottom:.35rem">Heading typeface</p>
+            <div class="choice-row" role="radiogroup" aria-labelledby="font-label">
+              <label><input type="radio" name="headFont" value="wide" checked> Wide grotesque</label>
+              <label><input type="radio" name="headFont" value="serif"> Book serif</label>
+              <label><input type="radio" name="headFont" value="mono"> Terminal mono</label>
+            </div>
+
+            <div style="margin-top:1.25rem">
+              <label for="size">Text size: <output id="size-output" for="size">17 px</output></label>
+              <input type="range" id="size" name="size" min="14" max="21" step="1" value="17">
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Page</legend>
+            <div class="choice-row">
+              <label><input type="checkbox" id="grid" name="grid"> Show graph-paper background</label>
+            </div>
+
+            <div style="margin-top:1.25rem">
+              <label for="tagline">Home page tagline</label>
+              <input type="text" id="tagline" name="tagline" maxlength="90"
+                     placeholder="Write your own line for the home page">
+              <p class="hint">Leave it empty to keep the original tagline.</p>
+            </div>
+          </fieldset>
+
+          <div class="lab-buttons">
+            <button type="submit" class="btn">Save for every page</button>
+            <button type="button" class="btn btn-ghost" id="randomize">Surprise me</button>
+            <button type="button" class="btn btn-ghost" id="reset">Reset to original</button>
+          </div>
+          <p class="lab-status" id="lab-status" role="status" aria-live="polite"></p>
+        </form>
+
+        <aside class="preview" aria-label="Live preview">
+          <div class="preview-bar" aria-hidden="true"><i></i><i></i><i></i><span>preview</span></div>
+          <div class="preview-body">
+            <h2 id="preview-title">Security starts with a good lock.</h2>
+            <p>This panel shows your theme on a heading, body text, a link and a button. The rest of the page changes with it.</p>
+            <p><a href="projects.html">A link to my projects</a></p>
+            <a class="btn" href="index.html">A button</a>
+            <div class="preview-swatches" aria-hidden="true">
+              <div style="background:var(--paper)"></div>
+              <div style="background:var(--surface)"></div>
+              <div style="background:var(--ink)"></div>
+              <div style="background:var(--accent)"></div>
+              <div style="background:var(--accent-2)"></div>
+            </div>
+            <div class="preview-meta">
+              <dl>
+                <dt>Scheme</dt><dd id="meta-scheme">Tuskegee crimson</dd>
+                <dt>Headings</dt><dd id="meta-font">Wide grotesque</dd>
+                <dt>Text size</dt><dd id="meta-size">17 px</dd>
+                <dt>Accent</dt><dd id="meta-accent">#9B1B30</dd>
+              </dl>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; <span id="year">2026</span> Solomon Ibidapo. Computer Science, Tuskegee University.</p>
+    </div>
+  </footer>
+  <script src="js/customize.js"></script>
+</body>
+</html>
