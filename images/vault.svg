@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 400" role="img" aria-labelledby="t d">
+  <title id="t">Padlock wired into a circuit board</title>
+  <desc id="d">A crimson padlock sits at the center of gold and navy circuit traces that run in from every edge.</desc>
+  <rect width="480" height="400" fill="#f6f7f9"/>
+  <!-- background grid -->
+  <g stroke="#dde1e7" stroke-width="1">
+    <path d="M0 40H480M0 80H480M0 120H480M0 160H480M0 200H480M0 240H480M0 280H480M0 320H480M0 360H480"/>
+    <path d="M40 0V400M80 0V400M120 0V400M160 0V400M200 0V400M240 0V400M280 0V400M320 0V400M360 0V400M400 0V400M440 0V400"/>
+  </g>
+  <!-- circuit traces running into the lock -->
+  <g fill="none" stroke="#18202d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 120H80L120 160H170"/>
+    <path d="M0 280H100L140 240H170"/>
+    <path d="M480 120H400L360 160H310"/>
+    <path d="M480 280H380L340 240H310"/>
+    <path d="M200 400V350L220 330"/>
+    <path d="M280 400V350L260 330"/>
+  </g>
+  <g fill="none" stroke="#d9a21b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 200H170"/>
+    <path d="M480 200H310"/>
+    <path d="M240 0V40L200 80V95"/>
+    <path d="M240 0V40L280 80V95"/>
+    <path d="M60 400V340H140"/>
+    <path d="M420 400V340H340"/>
+  </g>
+  <!-- solder pads -->
+  <g fill="#f6f7f9" stroke="#18202d" stroke-width="4">
+    <circle cx="80" cy="120" r="7"/><circle cx="100" cy="280" r="7"/>
+    <circle cx="400" cy="120" r="7"/><circle cx="380" cy="280" r="7"/>
+    <circle cx="140" cy="340" r="7"/><circle cx="340" cy="340" r="7"/>
+  </g>
+  <g fill="#d9a21b">
+    <circle cx="200" cy="95" r="7"/><circle cx="280" cy="95" r="7"/>
+    <circle cx="170" cy="200" r="7"/><circle cx="310" cy="200" r="7"/>
+  </g>
+  <!-- shackle -->
+  <path d="M190 175V140a50 50 0 0 1 100 0V175" fill="none" stroke="#18202d" stroke-width="22" stroke-linecap="round"/>
+  <!-- lock body -->
+  <rect x="160" y="165" width="160" height="150" rx="14" fill="#9b1b30"/>
+  <rect x="160" y="165" width="160" height="150" rx="14" fill="none" stroke="#18202d" stroke-width="5"/>
+  <!-- keyhole -->
+  <circle cx="240" cy="225" r="17" fill="#18202d"/>
+  <path d="M231 232L224 275H256L249 232Z" fill="#18202d"/>
+  <!-- rivets -->
+  <g fill="#d9a21b"><circle cx="178" cy="183" r="5"/><circle cx="302" cy="183" r="5"/><circle cx="178" cy="297" r="5"/><circle cx="302" cy="297" r="5"/></g>
+</svg>
